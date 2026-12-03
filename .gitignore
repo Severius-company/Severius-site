@@ -16,3 +16,6 @@ coverage/
 *.tsbuildinfo
 .vercel
 newsite2.0-codex/
+
+# Build Vite
+dist/

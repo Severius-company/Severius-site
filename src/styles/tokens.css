@@ -1,0 +1,48 @@
+:root {
+  /* Light Swiss-Editorial Palette (inspired by emergelabs.com.br) */
+  --white: #ffffff;
+  --paper: #f2f2f2;
+  --paper-2: #f7f7f6;
+  --ink: #000000;
+  --ink-2: #1a1a1a;
+  --muted: rgba(0, 0, 0, 0.68);
+  --soft: rgba(0, 0, 0, 0.48);
+  --line: rgba(0, 0, 0, 0.09);
+
+  /* Dark Obsidian Stage Palette */
+  --dark: #090b10;
+  --dark-2: #12151e;
+  --dark-surface: #151923;
+  --line-d: rgba(255, 255, 255, 0.1);
+  --ink-d: #ffffff;
+  --muted-d: rgba(255, 255, 255, 0.72);
+  --soft-d: rgba(255, 255, 255, 0.46);
+
+  /* Severius Brand Accents */
+  --accent: #1c5cff;
+  --accent-strong: #1344cc;
+  --accent-glow: #9eff00;
+  --accent-ink: #ffffff;
+
+  /* Typography */
+  --f-display: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --f-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --f-logo: 'Inter Tight', 'DM Sans', system-ui, sans-serif;
+  --f-code: 'JetBrains Mono', ui-monospace, Menlo, monospace;
+
+  /* Layout & Spacing */
+  --nav-h: 46px;
+  --pad: clamp(16px, 2.8vw, 40px);
+  --sec: clamp(88px, 9.5vw, 144px);
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+
+  /* Motion Design System Tokens */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-io: cubic-bezier(0.74, 0.03, 0.44, 0.95);
+  --dur-micro: 120ms;
+  --dur-quick: 220ms;
+  --dur-std: 360ms;
+  --dur-slow: 680ms;
+}

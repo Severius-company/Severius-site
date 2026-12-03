@@ -1,0 +1,7 @@
+{
+  "git": {
+    "deploymentEnabled": {
+      "preview/severius-emerge-edition": false
+    }
+  }
+}

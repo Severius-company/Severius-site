@@ -1,39 +1,33 @@
 {
-  "name": "severius-website",
-  "version": "0.1.0",
+  "name": "severius-emerge-site",
+  "version": "1.0.0",
   "private": true,
-  "description": "Site institucional da Severius (Next.js + Tailwind).",
+  "type": "module",
+  "description": "Site institucional da Severius com arquitetura editorial, narrativa em capítulos, GSAP ScrollTrigger + Observer, Three.js 3D e Motion.",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "eslint .",
+    "dev": "vite --port 4320 --host 127.0.0.1",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --port 4320 --host 127.0.0.1",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run",
-    "test:watch": "vitest",
-    "test:e2e": "playwright test"
+    "serve": "node server.mjs"
   },
   "dependencies": {
-    "next": "^16.3.5",
-    "react": "^19.2.0",
-    "react-dom": "^19.2.0"
+    "@gsap/react": "^2.1.2",
+    "gsap": "^3.13.0",
+    "lenis": "^1.3.1",
+    "lucide-react": "^0.511.0",
+    "motion": "^12.12.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "three": "^0.176.0"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.13.0",
-    "@playwright/test": "^1.63.0",
-    "@tailwindcss/postcss": "^4.3.3",
-    "@testing-library/jest-dom": "^7.0.1",
-    "@testing-library/react": "^16.3.3",
-    "@testing-library/user-event": "^14.6.7",
-    "@types/node": "^26.6.2",
-    "@types/react": "^19.3.0",
-    "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.1.1",
-    "eslint": "^9.39.5",
-    "eslint-config-next": "^16.3.5",
-    "jsdom": "^30.1.0",
-    "tailwindcss": "^4.3.3",
-    "typescript": "^6.0.3",
-    "vitest": "^5.0.1"
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@types/three": "^0.176.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
   }
 }

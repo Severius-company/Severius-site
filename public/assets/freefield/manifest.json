@@ -1,0 +1,8 @@
+{
+  "generatedWith": "neuregex/freefield",
+  "note": "Coloque aqui os arquivos gerados pelo Freefield e preencha os caminhos abaixo para ativar vídeos/imagens automaticamente no site.",
+  "heroVideo": null,
+  "heroImage": null,
+  "equipeVideo": null,
+  "showcaseMedia": {}
+}
